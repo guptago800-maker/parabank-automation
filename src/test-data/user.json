@@ -1,0 +1,18 @@
+{
+  "newUser": {
+    "firstName": "Gourav",
+    "lastName": "Gupta",
+    "address": "123 Main Street",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "zipCode": "700001",
+    "phone": "9876543210",
+    "ssn": "123-45-6789",
+    "username": "Gourav99",
+    "password": "Crusher@1999"
+  },
+  "existingUser": {
+    "username": "Gourav99",
+    "password": "Crusher@1999"
+  }
+}

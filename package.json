@@ -1,0 +1,17 @@
+{
+  "name": "parabank-automation",
+  "version": "1.0.0",
+  "description": "Playwright BDD + POM automation for ParaBank",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:smoke": "npx playwright test --grep @smoke",
+    "test:negative": "npx playwright test --grep @negative",
+    "test:e2e": "npx playwright test --grep @e2e",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "typescript": "^5.4.5"
+  }
+}
